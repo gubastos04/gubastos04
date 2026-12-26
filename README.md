@@ -38,8 +38,6 @@ Jogos, música e webtoons. Foi daí que veio o formato desta página.
   <img src="./assets/07-continua.svg" width="100%" alt="Próxima fase: 2027. Ele sobe uma escada até uma porta iluminada e pergunta: tem vaga para mim no próximo episódio? Continua em 2027.">
 </p>
 
-<p align="center"><b>Cena pós-créditos:</b> a cobrinha devora as minhas contribuições.</p>
-
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/gubastos04/gubastos04/output/cobrinha-escura.svg">
