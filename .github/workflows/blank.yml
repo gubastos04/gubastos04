@@ -28,6 +28,8 @@ jobs:
           outputs: |
             dist/github-snake.svg
             dist/github-snake-dark.svg?palette=github-dark
+            dist/cobrinha-clara.svg?color_snake=#140807&color_dots=#f3e4db,#efb3a8,#e0606c,#b3122a,#5c1220
+            dist/cobrinha-escura.svg?color_snake=#d5d8df&color_dots=#2a1a1c,#5c1220,#8a0c1f,#b3122a,#ff5a6e
             dist/ocean.gif?color_snake=orange&color_dots=#bfd6f6,#8dbdff,#64a1f4,#4b91f1,#3c7dd9
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
